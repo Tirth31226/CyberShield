@@ -337,7 +337,7 @@ B.Tech – Computer Science and Engineering
 
 Marwadi University, Rajkot, Gujarat
 
-- GitHub: https://github.com/Tirthgediya
+- GitHub: https://github.com/Tirth31226
 - LinkedIn: https://www.linkedin.com/in/tirth-gediya-327019368/
 
 ---

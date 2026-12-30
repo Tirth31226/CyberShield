@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CyberShield - Intelligent phishing detection and URL security analysis powered by machine learning.">
+
+    <meta name="theme-color" content="#080d19">
+
+    <title>CyberShield | Intelligent Phishing Detection</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon" aria-hidden="true">C</div>
+
+                <div class="brand-text">
+                    <h2>CyberShield</h2>
+                    <span>URL SECURITY SYSTEM</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+
+                <p class="nav-heading">MENU</p>
+
+                <a href="#dashboard" class="nav-link active">
+                    <span class="nav-icon" aria-hidden="true">&#9672;</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#scanner" class="nav-link">
+                    <span class="nav-icon" aria-hidden="true">&#8981;</span>
+                    <span>URL Scanner</span>
+                </a>
+
+                <a href="#history" class="nav-link">
+                    <span class="nav-icon" aria-hidden="true">&#9687;</span>
+                    <span>Scan History</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="system-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+
+                    <div>
+                        <strong>System Status</strong>
+                        <small>Ready to scan</small>
+                    </div>
+                </div>
+
+                <p class="sidebar-version">CyberShield v1.0.0</p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard">
+
+            <!-- Header -->
+            <header class="top-header">
+
+                <div class="page-heading">
+                    <p class="breadcrumb">SECURITY / DASHBOARD</p>
+
+                    <h1>Security Dashboard</h1>
+
+                    <p>Analyze URLs and identify potential phishing threats.</p>
+                </div>
+
+                <div class="header-right">
+
+                    <div class="security-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Protection Active
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Overview -->
+            <section class="overview-section">
+
+                <div class="welcome-card">
+
+                    <div class="welcome-content">
+
+                        <span class="eyebrow">
+                            INTELLIGENT URL PROTECTION
+                        </span>
+
+                        <h2>
+                            Stay One Step Ahead
+                            <span>of Cyber Threats.</span>
+                        </h2>
+
+                        <p>
+                            Scan suspicious URLs using machine learning
+                            and identify potential phishing websites.
+                        </p>
+
+                        <a href="#scanner" class="primary-link">
+                            Start Scanning <span aria-hidden="true">&rarr;</span>
+                        </a>
+
+                    </div>
+
+                    <div class="welcome-visual" aria-hidden="true">
+
+                        <div class="shield-outer">
+
+                            <div class="shield-inner">
+                                <span>&#9670;</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Dashboard Analytics -->
+            <section class="analytics-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">SECURITY INSIGHTS</span>
+                        <h2>Scan Analytics</h2>
+                        <p>Overview of your recent URL security scans.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Analytics Cards -->
+                <div class="analytics-grid">
+
+                    <div class="analytics-card">
+
+                        <div class="analytics-card-header">
+                            <span>Total Recent Scans</span>
+                            <span class="analytics-icon">⌕</span>
+                        </div>
+
+                        <h3 id="totalScans">0</h3>
+
+                        <p>URLs analyzed</p>
+
+                    </div>
+
+
+                    <div class="analytics-card">
+
+                        <div class="analytics-card-header">
+                            <span>Phishing Detected</span>
+                            <span class="analytics-icon danger-icon">!</span>
+                        </div>
+
+                        <h3 id="phishingScans">0</h3>
+
+                        <p>Potential threats identified</p>
+
+                    </div>
+
+
+                    <div class="analytics-card">
+
+                        <div class="analytics-card-header">
+                            <span>Legitimate URLs</span>
+                            <span class="analytics-icon success-icon">✓</span>
+                        </div>
+
+                        <h3 id="legitimateScans">0</h3>
+
+                        <p>Classified as legitimate</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Scan Distribution -->
+                <div class="distribution-card">
+
+                    <div class="distribution-header">
+
+                        <div>
+                            <span class="eyebrow">THREAT OVERVIEW</span>
+
+                            <h3>Scan Distribution</h3>
+
+                            <p>Breakdown of your recent security scans.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phishing Distribution -->
+                    <div class="distribution-item">
+
+                        <div class="distribution-label">
+                            <span>Phishing URLs</span>
+                            <strong id="phishingPercentage">0%</strong>
+                        </div>
+
+                        <div class="distribution-track">
+
+                            <div
+                                class="distribution-fill phishing-fill"
+                                id="phishingBar">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Legitimate Distribution -->
+                    <div class="distribution-item">
+
+                        <div class="distribution-label">
+                            <span>Legitimate URLs</span>
+                            <strong id="legitimatePercentage">0%</strong>
+                        </div>
+
+                        <div class="distribution-track">
+
+                            <div
+                                class="distribution-fill legitimate-fill"
+                                id="legitimateBar">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- URL Scanner -->
+            <section class="scanner-section" id="scanner">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">THREAT ANALYSIS</span>
+
+                        <h2>URL Security Scanner</h2>
+
+                        <p>Enter a website URL to analyze its security.</p>
+                    </div>
+
+                    <span class="scanner-label">
+                        AI-POWERED SCANNER
+                    </span>
+
+                </div>
+
+
+                <div class="scanner-card">
+
+                    <label for="urlInput">Website URL</label>
+
+                    <div class="url-input-wrapper">
+
+                        <span class="input-icon" aria-hidden="true">&#8599;</span>
+
+                        <input
+                            type="url"
+                            id="urlInput"
+                            placeholder="https://example.com"
+                            autocomplete="url"
+                            spellcheck="false"
+                            aria-label="Enter website URL"
+                        >
+
+                        <button id="scanButton" type="button">
+                            <span class="button-icon" aria-hidden="true">&#8981;</span>
+                            Scan URL
+                        </button>
+
+                    </div>
+
+                    <div class="scanner-footer">
+
+                        <span>
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Ready for analysis
+                        </span>
+
+                        <span>Secure machine learning analysis</span>
+
+                    </div>
+
+                    <p
+                        id="errorMessage"
+                        class="error-message hidden"
+                        role="alert"
+                        aria-live="assertive">
+                    </p>
+
+                    <div
+                        id="loadingIndicator"
+                        class="loading-indicator hidden"
+                        aria-live="polite">
+
+                        <div class="loader" aria-hidden="true"></div>
+
+                        <span>Analyzing URL... Please wait.</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Analysis Results -->
+            <section
+                class="result-section hidden"
+                id="resultSection"
+                aria-live="polite">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">SCAN REPORT</span>
+                        <h2>Analysis Results</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="result-card">
+
+                    <div class="result-header">
+
+                        <div>
+                            <span class="result-label">SECURITY VERDICT</span>
+                            <h3 id="resultTitle">Analysis Complete</h3>
+                        </div>
+
+                        <span id="resultBadge" class="result-badge">
+                            Pending
+                        </span>
+
+                    </div>
+
+
+                    <div class="result-url">
+
+                        <span>Analyzed URL</span>
+
+                        <p id="resultUrl"></p>
+
+                    </div>
+
+
+                    <div class="result-metrics">
+
+                        <div class="metric-card">
+
+                            <span>Phishing Probability</span>
+
+                            <h3 id="phishingProbability">0%</h3>
+
+                        </div>
+
+                        <div class="metric-card">
+
+                            <span>Prediction Confidence</span>
+
+                            <h3 id="confidence">0%</h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="probability-section">
+
+                        <div class="probability-heading">
+
+                            <span>Phishing Risk</span>
+
+                            <strong id="probabilityText">0%</strong>
+
+                        </div>
+
+                        <div
+                            class="progress-track"
+                            role="progressbar"
+                            aria-label="Phishing probability"
+                            aria-valuemin="0"
+                            aria-valuemax="100"
+                            aria-valuenow="0"
+                            id="probabilityProgress">
+
+                            <div
+                                class="progress-fill"
+                                id="probabilityBar">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="result-footer">
+
+                        <span>
+                            ML Model:
+                            <strong id="modelName">Random Forest</strong>
+                        </span>
+
+                        <span>
+                            Threshold:
+                            <strong id="modelThreshold">0.5</strong>
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Scan History -->
+            <section class="history-section" id="history">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">RECENT ACTIVITY</span>
+
+                        <h2>Scan History</h2>
+
+                        <p>Your recent URL security analyses.</p>
+                    </div>
+
+                    <button
+                        id="clearHistoryButton"
+                        class="clear-button"
+                        type="button">
+
+                        Clear History
+
+                    </button>
+
+                </div>
+
+
+                <div class="history-card">
+
+                    <div class="history-table-wrapper">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">URL</th>
+                                    <th scope="col">RESULT</th>
+                                    <th scope="col">PHISHING PROBABILITY</th>
+                                    <th scope="col">TIME</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="historyTableBody">
+
+                                <tr id="emptyHistory">
+
+                                    <td colspan="4" class="empty-history">
+                                        No scans performed yet.
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="main-footer">
+
+                <p>
+                    &copy; 2026 Tirth Gediya. All Rights Reserved. |
+                    CyberShield
+                </p>
+
+                <p>
+                    Developed by Tirth Gediya |
+                    Powered by Machine Learning
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

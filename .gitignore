@@ -1,0 +1,50 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Exclude old V1 model
+/ml/phishing_model.pkl
+
+# Local project structure dump
+project_structure.txt
+
+# Internal backend backup
+/backend/main_v1_backup.py
+
+# Internal frontend backup
+/frontend/css/style_backup.css
+
+# Raw misclassified URL reports
+/ml/evaluation/false_negatives.csv
+/ml/evaluation/false_positives.csv
+/ml/evaluation/misclassified_samples.csv

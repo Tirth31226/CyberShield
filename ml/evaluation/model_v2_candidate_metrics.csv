@@ -1,0 +1,2 @@
+Model,Feature_Count,Threshold,Accuracy,Precision,Recall,F1_Score,ROC_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
+Random Forest,24,0.5,0.9775656324582339,0.8979823813583404,0.9523809523809523,0.9243820389059529,0.9940260505263941,19368,359,158,3160

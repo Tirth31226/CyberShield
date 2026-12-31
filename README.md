@@ -1,4 +1,4 @@
-# CyberShield – Intelligent Phishing Detection System
+﻿# CyberShield – Intelligent Phishing Detection System
 
 **An ML-powered URL security system that detects potentially malicious phishing URLs using machine learning and advanced URL feature analysis.**
 
@@ -138,6 +138,14 @@ Domain-grouped stratified splitting was used to reduce domain leakage between tr
 
 
 ## 📸 Application Screenshots
+
+## 🎥 Project Demonstration
+
+Watch CyberShield in action:
+
+[![CyberShield Demo](docs/screenshots/dashboard.jpg)](https://youtu.be/zFiLN9bzmXc)
+
+▶️ [Watch the Full Demo on YouTube](https://youtu.be/zFiLN9bzmXc)
 
 ### Security Dashboard
 

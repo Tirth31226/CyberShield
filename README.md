@@ -143,9 +143,9 @@ Domain-grouped stratified splitting was used to reduce domain leakage between tr
 
 Watch CyberShield in action:
 
-[![CyberShield Demo](docs/screenshots/dashboard.jpg)](https://youtu.be/zFiLN9bzmXc)
+[![CyberShield Demo](docs/screenshots/dashboard.jpg)](https://youtu.be/qWm3cu3i7nU)
 
-▶️ [Watch the Full Demo on YouTube](https://youtu.be/zFiLN9bzmXc)
+▶️ [Watch the Full Demo on YouTube](https://youtu.be/qWm3cu3i7nU)
 
 ### Security Dashboard
 

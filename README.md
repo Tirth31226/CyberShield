@@ -1,4 +1,4 @@
-﻿# CyberShield – Intelligent Phishing Detection System
+# CyberShield – Intelligent Phishing Detection System
 
 **An ML-powered URL security system that detects potentially malicious phishing URLs using machine learning and advanced URL feature analysis.**
 
@@ -40,7 +40,7 @@ It combines machine learning, backend API development, URL validation, security 
 | Backend | FastAPI |
 | Frontend | HTML, CSS, JavaScript |
 | API Testing | Pytest, FastAPI TestClient |
-| Model Storage | Joblib |
+| Model Storage | Joblib, Git LFS |
 | Development | VS Code, PowerShell |
 
 ## Machine Learning
@@ -136,10 +136,29 @@ Domain-grouped stratified splitting was used to reduce domain leakage between tr
           RESULTS DASHBOARD
 ```
 
+
+## 📸 Application Screenshots
+
+### Security Dashboard
+
+![CyberShield Dashboard](docs/screenshots/dashboard.jpg)
+
+### URL Security Scanner
+
+![CyberShield URL Scanner](docs/screenshots/url-scanner.jpg)
+
+### Detection Results
+
+![CyberShield Detection Results](docs/screenshots/legitimate-result.jpg)
+
+### Scan History
+
+![CyberShield Scan History](docs/screenshots/scan-history.jpg)
+
 ## Project Structure
 
 ```text
-Intelligent Phishing Detection System/
+CyberShield/
 │
 ├── backend/
 │   ├── main.py
@@ -166,7 +185,6 @@ Intelligent Phishing Detection System/
 │   ├── ablation_experiment.py
 │   ├── threshold_optimization.py
 │   ├── train_model_v2_candidate.py
-│   ├── phishing_model.pkl
 │   └── phishing_model_v2_candidate.pkl
 │
 ├── tests/
@@ -184,32 +202,51 @@ Intelligent Phishing Detection System/
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd "Intelligent Phishing Detection System"
+```powershell
+git clone https://github.com/Tirth31226/CyberShield.git
+cd CyberShield
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```powershell
 python -m venv .venv
 ```
 
-### 3. Activate the environment
+### 3. Activate the Environment
 
 ```powershell
-.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### 4. Install Dependencies
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-### 5. Start the backend
+### 5. Download the Machine Learning Model
+
+CyberShield uses Git LFS to manage its trained machine learning model.
+
+Install Git LFS if it is not already installed:
+
+```powershell
+git lfs install
+git lfs pull
+```
+
+Ensure the model file is available:
+
+`ml/phishing_model_v2_candidate.pkl`
+
+### 6. Start the Backend
+
+Open the first PowerShell terminal in the project root directory.
+
+Activate the virtual environment and run:
 
 ```powershell
 python -m uvicorn backend.main:app --reload
@@ -219,17 +256,31 @@ Backend URL:
 
 `http://127.0.0.1:8000`
 
-API documentation:
+API Documentation:
 
 `http://127.0.0.1:8000/docs`
 
-### 6. Start the frontend
+### 7. Start the Frontend
 
-Using the VS Code Live Server extension, open:
+Open a second PowerShell terminal in the project root directory.
 
-`frontend/index.html`
+Run:
 
-The frontend is configured to communicate with the local FastAPI backend.
+```powershell
+python -m http.server 5500
+```
+
+Frontend URL:
+
+`http://127.0.0.1:5500/frontend/`
+
+### 8. Access CyberShield
+
+Open the frontend in your browser:
+
+**http://127.0.0.1:5500/frontend/**
+
+Both backend and frontend servers must remain running while using the application.
 
 ## API Documentation
 
@@ -349,8 +400,11 @@ Marwadi University, Rajkot, Gujarat
 This project uses the URL-Phish: A Feature-Engineered Dataset for Phishing Detection (Version 2) dataset.
 
 **Original authors:** Linh Dam Minh and Hung Tran Cong
+
 **Source:** https://data.mendeley.com/datasets/65z9twcx3r/2
+
 **DOI:** https://doi.org/10.17632/65z9twcx3r.2
+
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 The original dataset was cleaned and processed for this project. The processed dataset contains 115,230 records.
